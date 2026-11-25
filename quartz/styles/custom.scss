@@ -1,3 +1,44 @@
-@use "./variables.scss" as *;
+.breadcrumb-container {
+  margin-bottom: 1.2rem !important;
+}
 
-// put your custom CSS here!
+.article-title {
+  margin-top: 1rem !important;
+}.breadcrumb-container {
+  margin-bottom: 1.2rem !important;
+}
+
+.article-title {
+  margin-top: 1rem !important;
+}
+
+.breadcrumb-container a {
+  color: #427e87 !important;
+}
+
+.page-title,
+.page-title a {
+  color: #315E65 !important;
+}
+
+.article-title {
+  color: #315E65 !important;
+}
+
+.page-listing .meta {
+  display: none !important;
+}
+
+.content-meta {
+  display: none !important;
+}
+.section-li .meta,
+.section .meta,
+.page-listing .meta {
+  display: none !important;
+}
+
+/* Stops the title from staying squeezed into the old date column */
+.section-li .section {
+  display: block !important;
+}

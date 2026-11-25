@@ -1,7 +1,5 @@
 ---
 title:
 draft: false
-tags:
-  -
 ---
  
