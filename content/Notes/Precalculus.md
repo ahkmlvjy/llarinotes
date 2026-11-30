@@ -1,6 +1,6 @@
 ---
-title: Precalculus Stewart
-draft: true
+title: Precalculus (Stewart)
+draft: false
 ---
 # 1. Fundamentals
 ## 1.1 Real Numbers
@@ -30,8 +30,7 @@ draft: true
 ## 1.2 Exponents and Radicals
 ### a. Zero and Negative Exponents
 **If** $a$ not 0 is any real number and $n$ is a positive integer, then
-$$a^n = 1 \space and \space a^{-n} = \frac{1}{a^n}$$
-
+$a^n = 1 \space and \space a^{-n} = \frac{1}{a^n}$
 ### b. Law of Exponents
 - $a^m a^n  = a^{m+n}$
 - $\frac{a^m}{a^n} = a^{m-n}$
@@ -47,5 +46,18 @@ $$a^n = 1 \space and \space a^{-n} = \frac{1}{a^n}$$
 - $\sqrt[m]{\sqrt[n]{a}} = \sqrt[mn]{a}$
 - $\sqrt[n]{a^n} = a \quad \text{if } n \text{ is odd}$
 - $\sqrt[n]{a^n} = |a| \quad \text{if } n \text{ is even}$
-
 ## 1.3 Algebraic Expressions
+### a. Special Product Formulas
+- $(A+B)(A-B) = A^2 - B^2$ | *Sum and product of same terms*
+- $(A+B)^2 = A^2 + 2AB + B^2$ | *Square of a sum*
+- $(A-B)^2 = A^2 -2AB +B^2$ | *Square of a difference*
+- $(A+B)^3 = A^3 + 3A^2B + 3AB^2 + B^3$ | *Cube of a sum*
+- $(A-B)^3 = A^3 - 3A^2B + 3AB^2 + B^3$ | *Cube of a difference*
+### b. Special Factoring Formulas
+- $A^2 - B^2 = (A-B)(A+B)$ | *Difference of squares*
+- $A^2 + 2AB + B^2 = (A+B)^2$ | *Perfect squares*
+- $A^2 - 2AB + B^2 = (A-B)^2$ | *Perfect squares*
+- $A^3 - B^3 = (A-B)(A^2 + 2AB + B^2)$ | *Difference of cubes*
+- $A^3+B^3 = (A+B)(A^2 - 2AB + B^2)$ | *Sum of cubes*
+## 1.4 Rational Expressions
+
