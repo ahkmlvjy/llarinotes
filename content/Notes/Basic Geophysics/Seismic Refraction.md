@@ -1,8 +1,10 @@
 ---
-title:
+title: Applied Seismology
 draft: true
+tags:
+  - Seismology
 ---
-## Seismic Wave Theory, MASW & Refraction (Active)
+
 ### 1. Fundamental of Seismic Methods
 ### 2. Type of Seismic Wave
 #### 2.1 P-Wave
@@ -13,5 +15,4 @@ draft: true
 ### 5. Dispersion and MASW
 ### 6. Data Acquisition
 ### 7. Basic Signal Processing
- 
-## Microtremor Measurement & Analysis (HVSR) (Passive)
+

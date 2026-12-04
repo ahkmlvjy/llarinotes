@@ -1,6 +1,8 @@
 ---
 title: Precalculus (Stewart)
 draft: false
+tags:
+  - Math
 ---
 # 1. Fundamentals
 ## 1.1 Real Numbers

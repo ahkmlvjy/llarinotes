@@ -28,7 +28,7 @@ See [[BasesPage#Obsidian compatibility]] for details.
 
 ## Demo
 
-![[Base.base]]
+![[docs/Base.base]]
 
 ## Customization
 

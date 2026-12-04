@@ -1,6 +1,8 @@
 ---
-title:
+title: Geomagnetic Methods
 draft: false
+tags:
+  - Potential
 ---
 ### 1. Principle of Magnetic Methods
 ### 2. Magnetism of The Earth

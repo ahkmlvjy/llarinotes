@@ -1,6 +1,7 @@
 ---
 title: Resistivity Methods
 draft: false
+tags:
 ---
 ### 1. Fundamental Theory
 ### 2. Effect of Inhomogeneous Ground

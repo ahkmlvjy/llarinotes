@@ -25,20 +25,19 @@
   color: #315E65 !important;
 }
 
-.page-listing .meta {
-  display: none !important;
+ul.tags,
+ul.tags > li {
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
 }
 
-.content-meta {
-  display: none !important;
-}
-.section-li .meta,
-.section .meta,
-.page-listing .meta {
-  display: none !important;
+ul.tags > li > a.internal.tag-link {
+  background-color: rgba(132, 165, 157, 0.18);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
 }
 
-/* Stops the title from staying squeezed into the old date column */
-.section-li .section {
-  display: block !important;
+ul.tags > li {
+  list-style: none;
 }

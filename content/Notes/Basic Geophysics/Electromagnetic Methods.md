@@ -1,6 +1,7 @@
 ---
 title: Electromagnetic Methods
 draft: false
+tags:
 ---
 ### 1. Electromagnetic Theory
 ### 2. EM Equipment

@@ -1,6 +1,7 @@
 ---
 title: Geophysical Well Logging
 draft: false
+tags:
 ---
 ### 1. Resistivity Methods
 ### 2. Self-Poteential (SP) Logging

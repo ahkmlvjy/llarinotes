@@ -56,7 +56,7 @@ plugins:
         - filesystem
     order: 10
   - source: "@quartz-community/syntax-highlighting"
-    enabled: true
+    enabled: false
     options:
       theme:
         light: github-light
@@ -83,10 +83,13 @@ plugins:
     order: 30
   - source: "@quartz-community/table-of-contents"
     enabled: false
+    options:
+      collapseByDefault: false
+      layout: modern
     order: 50
     layout:
       position: right
-      priority: 30
+      priority: 30 
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -239,7 +242,7 @@ plugins:
     options: {}
     order: 50
   - source: "@quartz-community/note-properties"
-    enabled: true
+    enabled: false
     options:
       includeAll: false
       includedProperties:
