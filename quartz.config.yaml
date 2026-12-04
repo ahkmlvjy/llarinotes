@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: llarine.github.io
+  baseUrl: ahkmlvjy.github.io/llarinotes
   ignorePatterns:
     - private
     - templates
